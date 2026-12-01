@@ -1,0 +1,10 @@
+{
+  "mode": "completo",
+  "showHeading": true,
+  "showPhoto": true,
+  "showDistance": true,
+  "showDuration": true,
+  "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+  "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+  "routeEngine": "osrm"
+}
