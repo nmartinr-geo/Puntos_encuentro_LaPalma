@@ -1,0 +1,20 @@
+{
+  "name": "evacuacion-volcanica",
+  "label": "Evacuación volcánica",
+  "type": "widget",
+  "version": "12.1.0",
+  "exbVersion": "1.21.0",
+  "author": "",
+  "description": "Consulta modular y recorridos orientativos de evacuación de La Palma",
+  "copyright": "",
+  "license": "",
+  "properties": {
+    "hasSettingPage": true
+  },
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "translatedLocales": [
+    "en"
+  ]
+}
