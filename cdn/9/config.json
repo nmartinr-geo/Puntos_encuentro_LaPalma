@@ -1,0 +1,1694 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0",
+        "MEDIUM": "layout_51",
+        "SMALL": "layout_109"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "header": true,
+      "bodyBackgroundColor": "#353535",
+      "label": "Página",
+      "bodyTextColor": "#ffffff"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_198",
+          "bbox": {
+            "left": "18.1%",
+            "right": "23.2%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "58.7%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "widget_224",
+          "bbox": {
+            "left": "0.0%",
+            "right": "81.9%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "18.1%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_222",
+          "bbox": {
+            "left": "76.7%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "23.3%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "1",
+        "5",
+        "10"
+      ]
+    },
+    "layout_24": {
+      "type": "FIXED",
+      "order": [
+        "0"
+      ],
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_232",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "2.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "98.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      }
+    },
+    "layout_25": {
+      "type": "FIXED",
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "setting": {
+            "style": {},
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "bottom": true,
+              "top": false,
+              "width": "CUSTOM",
+              "height": "AUTO"
+            },
+            "vCenter": false,
+            "hCenter": false,
+            "lockParent": false
+          },
+          "bbox": {
+            "left": "4.00%",
+            "top": "5.00%",
+            "width": "92.00%",
+            "height": 30,
+            "right": 340,
+            "bottom": "86.4774%"
+          },
+          "widgetId": "widget_75",
+          "isPending": false,
+          "parent": "layout_25"
+        },
+        "2": {
+          "type": "WIDGET",
+          "setting": {
+            "style": {},
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "bottom": true,
+              "top": false,
+              "width": "CUSTOM",
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false,
+            "order": 0,
+            "lockParent": false,
+            "lockLayout": false
+          },
+          "bbox": {
+            "left": "3.9968%",
+            "top": "14.0000%",
+            "width": "91.9988%",
+            "height": "8.0000%",
+            "right": "17px",
+            "bottom": "468px"
+          },
+          "widgetId": "widget_76",
+          "isPending": false,
+          "parent": "layout_25"
+        },
+        "3": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "4.0000%",
+            "right": "21.0000%",
+            "top": "24.00%",
+            "bottom": "8.6667%",
+            "width": "92.00%",
+            "height": "71.00%"
+          },
+          "widgetId": "widget_77",
+          "parent": "layout_25"
+        }
+      },
+      "order": [
+        "1",
+        "2",
+        "3"
+      ],
+      "setting": {
+        "lockDescendants": true
+      }
+    },
+    "layout_50": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_241",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "85px"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_51": {
+      "type": "FIXED",
+      "content": {
+        "3": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
+          },
+          "widgetId": "widget_200",
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "3"
+      ]
+    },
+    "layout_55": {
+      "type": "ROW",
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "bbox": {
+            "left": 7,
+            "width": 5,
+            "height": "600px"
+          },
+          "widgetId": "widget_187",
+          "setting": {
+            "heightMode": "fit"
+          },
+          "parent": "layout_55",
+          "isPending": true
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_198",
+          "setting": {
+            "autoProps": {
+              "height": "STRETCH"
+            }
+          },
+          "bbox": {
+            "left": 0,
+            "width": 12,
+            "height": "380px"
+          }
+        }
+      },
+      "order": [
+        "2",
+        "1"
+      ],
+      "label": "Default"
+    },
+    "layout_65": {
+      "type": "COLUMN",
+      "setting": {
+        "space": 10
+      },
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "361px",
+            "height": 314
+          },
+          "widgetId": "widget_188",
+          "setting": {
+            "autoProps": {
+              "height": "STRETCH"
+            }
+          },
+          "isPending": true,
+          "parent": "layout_65"
+        },
+        "1": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "355px",
+            "height": "180.00px"
+          },
+          "widgetId": "widget_189",
+          "isPending": true,
+          "setting": {
+            "autoProps": {
+              "height": "CUSTOM"
+            }
+          },
+          "parent": "layout_65"
+        }
+      },
+      "order": [
+        "0",
+        "1"
+      ],
+      "label": "Default"
+    },
+    "layout_66": {
+      "type": "COLUMN",
+      "setting": {
+        "space": 0
+      },
+      "content": {},
+      "order": [],
+      "label": "Default"
+    },
+    "layout_70": {
+      "type": "COLUMN",
+      "setting": {
+        "padding": {
+          "number": [
+            10,
+            0,
+            10,
+            0
+          ],
+          "unit": "px"
+        }
+      },
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "353px",
+            "height": 33
+          },
+          "widgetId": "widget_158",
+          "parent": "layout_70",
+          "isPending": true
+        },
+        "1": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "353px",
+            "height": 76
+          },
+          "widgetId": "widget_159",
+          "parent": "layout_70",
+          "setting": {
+            "autoProps": {
+              "height": "AUTO"
+            }
+          },
+          "isPending": true
+        },
+        "2": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "353px",
+            "height": "30.00px"
+          },
+          "widgetId": "widget_160",
+          "parent": "layout_70"
+        }
+      },
+      "order": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": "Default"
+    },
+    "layout_71": {
+      "type": "ROW",
+      "content": {
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_242",
+          "setting": {
+            "autoProps": {
+              "height": "STRETCH"
+            }
+          },
+          "bbox": {
+            "left": 0,
+            "width": 12,
+            "height": "100px"
+          }
+        }
+      },
+      "order": [
+        "2"
+      ],
+      "label": "Default"
+    },
+    "layout_94": {
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "content": {},
+      "order": []
+    },
+    "layout_95": {
+      "type": "FIXED",
+      "label": "Map FixedLayout"
+    },
+    "layout_97": {
+      "type": "COLUMN",
+      "setting": {
+        "padding": {
+          "number": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "unit": "px"
+        }
+      },
+      "order": [
+        "1",
+        "0"
+      ],
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "570px",
+            "height": 431
+          },
+          "widgetId": "widget_190"
+        },
+        "1": {
+          "type": "WIDGET",
+          "bbox": {
+            "width": "570px",
+            "height": 491
+          },
+          "widgetId": "widget_185"
+        }
+      },
+      "label": "Default"
+    },
+    "layout_101": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_220",
+          "bbox": {
+            "width": "235px",
+            "height": 776
+          }
+        }
+      },
+      "type": "COLUMN",
+      "label": "Default",
+      "order": [
+        "0"
+      ],
+      "setting": {
+        "space": 1
+      }
+    },
+    "layout_109": {
+      "type": "FIXED",
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_198",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "45.4%",
+            "width": "100.0%",
+            "height": "54.6%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "widget_236",
+          "bbox": {
+            "left": "0.0%",
+            "right": "78.0%",
+            "top": "0.0%",
+            "bottom": "22.7%",
+            "width": "22.0%",
+            "height": "77.3%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": false,
+              "height": "STRETCH"
+            },
+            "vCenter": false,
+            "hCenter": false
+          },
+          "isPending": true
+        },
+        "6": {
+          "type": "WIDGET",
+          "widgetId": "widget_237",
+          "bbox": {
+            "left": "78.5%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "45.9%",
+            "width": "21.5%",
+            "height": "54.1%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          },
+          "isPending": true
+        },
+        "9": {
+          "type": "WIDGET",
+          "widgetId": "widget_239",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "54.7%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "45.3%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        },
+        "10": {
+          "type": "WIDGET",
+          "widgetId": "widget_242",
+          "bbox": {
+            "left": "0.0%",
+            "right": "5%",
+            "top": "54.7%",
+            "bottom": "5%",
+            "width": "100.0%",
+            "height": "45.3%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          },
+          "isPending": true
+        }
+      },
+      "order": [
+        "1",
+        "5",
+        "6",
+        "9",
+        "10"
+      ]
+    },
+    "layout_110": {
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_220",
+          "bbox": {
+            "left": "44.6%",
+            "right": "21.0%",
+            "top": "22.3%",
+            "bottom": "32.8%",
+            "width": "34.4%",
+            "height": "44.9%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          },
+          "isPending": true
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "widget_222",
+          "bbox": {
+            "left": "4.2%",
+            "right": "62.4%",
+            "top": "20.8%",
+            "bottom": "16.8%",
+            "width": "33.5%",
+            "height": "62.4%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false
+            }
+          },
+          "isPending": true
+        }
+      },
+      "order": [
+        "0",
+        "2"
+      ]
+    },
+    "layout_111": {
+      "content": {},
+      "type": "COLUMN",
+      "label": "Default",
+      "order": [],
+      "setting": {
+        "space": 1
+      }
+    },
+    "layout_112": {
+      "content": {},
+      "type": "COLUMN",
+      "label": "Default",
+      "order": [],
+      "setting": {
+        "space": 1
+      }
+    },
+    "layout_113": {
+      "type": "FIXED",
+      "order": [
+        "0"
+      ],
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_232",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "2.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "98.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "exbVersion": "1.21.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/morandi/",
+  "forBuilderAttributes": {
+    "lockLayout": false,
+    "viewPortSize": {}
+  },
+  "template": "monitor",
+  "widgets": {
+    "widget_75": {
+      "uri": "widgets/common/text/",
+      "version": "1.21.0",
+      "config": {
+        "text": "<p><strong style=\"color: var(--dark-800); font-size: 24px;\">﻿TABLE</strong></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_75",
+      "label": "Texto 2"
+    },
+    "widget_76": {
+      "uri": "widgets/common/text/",
+      "version": "1.21.0",
+      "config": {
+        "text": "<p></p>",
+        "placeholder": "<p><span style=\"color: var(--dark-800); font-size: 16px;\">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</span></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_76",
+      "label": "Texto 3"
+    },
+    "widget_77": {
+      "uri": "widgets/common/table/",
+      "version": "1.21.0",
+      "config": {
+        "layersConfig": [],
+        "arrangeType": "TABS",
+        "tableMode": "LAYER",
+        "enableRelatedRecords": false,
+        "enableAttachments": false,
+        "columnSetting": {
+          "responsiveType": "FIXED",
+          "columnWidth": 200,
+          "wrapText": false,
+          "textAlign": "start"
+        },
+        "headerFontSetting": {
+          "backgroundColor": "",
+          "fontSize": 14,
+          "bold": false,
+          "color": ""
+        },
+        "enableSelect": true,
+        "selectMode": "SINGLE",
+        "enableRefresh": true,
+        "enableDelete": false,
+        "enableShowHideColumn": true,
+        "showCount": true,
+        "pagingStyle": "SCROLL",
+        "pageSize": 50
+      },
+      "id": "widget_77",
+      "label": "Tabla"
+    },
+    "widget_158": {
+      "uri": "widgets/common/text/",
+      "version": "1.21.0",
+      "config": {
+        "text": "<p style=\"text-align: center;\">Eos id amet inani <span style=\"font-size: 18px;\"><span class=\"ql-cursor\">﻿</span></span></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_158",
+      "useDataSourcesEnabled": false,
+      "label": "Texto 6"
+    },
+    "widget_159": {
+      "uri": "widgets/common/text/",
+      "version": "1.21.0",
+      "config": {
+        "text": "<p style=\"text-align: center;\"><strong style=\"font-size: 42px; color: var(--primary);\">﻿</strong></p>",
+        "placeholder": "<p style=\"text-align: center;\"><strong style=\"color: var(--primary); font-size: 42px;\">Estadísticas</strong></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_159",
+      "label": "Texto 7"
+    },
+    "widget_160": {
+      "uri": "widgets/common/text/",
+      "version": "1.21.0",
+      "config": {
+        "text": "<p style=\"text-align: center;\"><br></p>",
+        "placeholder": "<p style=\"text-align: center;\"><span style=\"font-size: 18px;\">Lorem ipsum dolor sit amet </span></p>",
+        "style": {
+          "verticalAlign": "start",
+          "wrap": true
+        }
+      },
+      "id": "widget_160",
+      "label": "Texto 8"
+    },
+    "widget_185": {
+      "uri": "widgets/layout/row/",
+      "version": "1.21.0",
+      "config": {
+        "space": 10,
+        "style": {
+          "padding": {
+            "number": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit": "px"
+          }
+        }
+      },
+      "id": "widget_185",
+      "layouts": {
+        "DEFAULT": {
+          "MEDIUM": "layout_55"
+        }
+      },
+      "label": "Fila 3"
+    },
+    "widget_187": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "config": {
+        "space": {
+          "distance": 10
+        },
+        "style": {
+          "padding": {
+            "space": [
+              10
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_187",
+      "layouts": {
+        "DEFAULT": {
+          "MEDIUM": "layout_65"
+        }
+      },
+      "label": "Columna 6"
+    },
+    "widget_188": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "config": {
+        "space": {
+          "distance": 0
+        },
+        "style": {
+          "padding": {
+            "space": [
+              10
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_188",
+      "layouts": {
+        "DEFAULT": {
+          "MEDIUM": "layout_66"
+        }
+      },
+      "label": "Columna 7"
+    },
+    "widget_189": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "config": {
+        "space": 10,
+        "style": {
+          "padding": {
+            "number": [
+              10,
+              0,
+              10,
+              0
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_189",
+      "layouts": {
+        "DEFAULT": {
+          "MEDIUM": "layout_70"
+        }
+      },
+      "style": {
+        "background": {
+          "color": "#ffffff",
+          "fillType": "fill",
+          "image": {
+            "url": ""
+          }
+        },
+        "border": {
+          "type": "solid",
+          "color": "var(--light-400)",
+          "width": "1px"
+        }
+      },
+      "label": "Columna 8"
+    },
+    "widget_190": {
+      "uri": "widgets/layout/row/",
+      "version": "1.21.0",
+      "config": {
+        "space": 10,
+        "style": {
+          "padding": {
+            "number": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "unit": "px"
+          }
+        }
+      },
+      "id": "widget_190",
+      "layouts": {
+        "DEFAULT": {
+          "MEDIUM": "layout_71"
+        }
+      },
+      "label": "Fila 4"
+    },
+    "widget_198": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.21.0",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canNavigation": true,
+          "canBaseMap": false,
+          "canLocate": true
+        },
+        "isUseCustomMapState": false,
+        "initialMapState": null,
+        "initialMapDataSourceID": "dataSource_1",
+        "layoutIndex": 1,
+        "selectionHighlightColor": "#ffffff",
+        "selectionHighlightHaloColor": "#ffffff",
+        "disablePopUp": true,
+        "showPopupUponSelection": false,
+        "clientQueryDataSourceIds": [
+          "dataSource_1"
+        ],
+        "scaleRange": null,
+        "customLODs": null
+      },
+      "id": "widget_198",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_94",
+          "MEDIUM": "layout_95",
+          "SMALL": "layout_110"
+        }
+      },
+      "style": {
+        "border": {
+          "type": "solid",
+          "color": "var(--dark)",
+          "width": "1px"
+        }
+      },
+      "label": "Mapa",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ],
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "widget_200": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "config": {
+        "space": 10,
+        "style": {
+          "padding": {
+            "number": [
+              10,
+              10,
+              10,
+              10
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_200",
+      "layouts": {
+        "DEFAULT": {
+          "MEDIUM": "layout_97"
+        }
+      },
+      "label": "Columna 9"
+    },
+    "widget_220": {
+      "uri": "widgets/evacuacion-volcanica/",
+      "version": "12.1.0",
+      "label": "Evacuación volcánica",
+      "config": {
+        "mode": "completo",
+        "showHeading": true,
+        "showPhoto": true,
+        "showDistance": true,
+        "showDuration": true,
+        "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+        "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+        "enable_buscador": false,
+        "enable_gps": true,
+        "enable_mapa": true,
+        "enable_ficha": false,
+        "enable_ruta": true,
+        "featuresConfigured": true,
+        "fontSize": 13,
+        "titleSize": 18,
+        "enable_distancia": false,
+        "enable_tiempo": false,
+        "enable_recomendaciones": false,
+        "enable_acerca": true,
+        "enable_encabezado": false,
+        "showWarning": false,
+        "routeEngine": "ors",
+        "orsProxyUrl": "https://evacuacion-lapalma.nmartinraya.workers.dev/directions"
+      },
+      "id": "widget_220",
+      "useMapWidgetIds": [
+        "widget_198"
+      ]
+    },
+    "widget_222": {
+      "uri": "widgets/evacuacion-volcanica/",
+      "version": "12.1.0",
+      "label": "Evacuación volcánica 3",
+      "config": {
+        "mode": "completo",
+        "showHeading": true,
+        "showPhoto": true,
+        "showDistance": true,
+        "showDuration": true,
+        "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+        "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+        "enable_buscador": false,
+        "enable_gps": false,
+        "enable_mapa": false,
+        "enable_ficha": true,
+        "enable_ruta": false,
+        "featuresConfigured": true,
+        "enable_distancia": true,
+        "enable_tiempo": true,
+        "showIcons": true,
+        "metricIcons": true,
+        "showMetricStatus": false,
+        "metricLayout": "row",
+        "metricAlign": "left",
+        "background": "#353535",
+        "surface": "#292929",
+        "textColor": "#ffffff",
+        "mutedColor": "#d0d0d0",
+        "accent": "#0079a8",
+        "buttonText": "#ffffff",
+        "borderColor": "#606060",
+        "showWarning": false,
+        "enable_recomendaciones": true,
+        "enable_acerca": false,
+        "enable_encabezado": false
+      },
+      "id": "widget_222",
+      "useMapWidgetIds": [
+        "widget_198"
+      ]
+    },
+    "widget_224": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "label": "Columna 12",
+      "config": {
+        "space": {
+          "distance": 1,
+          "unit": "px"
+        },
+        "style": {
+          "padding": {
+            "space": [
+              10
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_224",
+      "layouts": {
+        "DEFAULT": {
+          "LARGE": "layout_101"
+        }
+      }
+    },
+    "widget_232": {
+      "uri": "widgets/evacuacion-volcanica/",
+      "version": "12.1.0",
+      "label": "Evacuación volcánica 6",
+      "config": {
+        "mode": "completo",
+        "showHeading": true,
+        "showPhoto": true,
+        "showDistance": true,
+        "showDuration": true,
+        "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+        "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+        "enable_buscador": false,
+        "enable_gps": false,
+        "enable_mapa": false,
+        "enable_ficha": false,
+        "enable_ruta": false,
+        "enable_distancia": false,
+        "enable_tiempo": false,
+        "enable_recomendaciones": false,
+        "enable_acerca": false,
+        "enable_encabezado": true,
+        "featuresConfigured": true,
+        "aboutMode": "button",
+        "showIcons": false,
+        "aboutTitle": "",
+        "aboutButton": "",
+        "headerShowAbout": false,
+        "headerShowShare": true,
+        "headerShareUrl": "https://nmartinr-geo.github.io/Puntos_encuentro_LaPalma/"
+      },
+      "id": "widget_232",
+      "useMapWidgetIds": [
+        "widget_198"
+      ]
+    },
+    "widget_236": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "label": "Columna 12",
+      "config": {
+        "space": {
+          "distance": 1,
+          "unit": "px"
+        },
+        "style": {
+          "padding": {
+            "space": [
+              10
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_236",
+      "layouts": {
+        "DEFAULT": {
+          "SMALL": "layout_111"
+        }
+      }
+    },
+    "widget_237": {
+      "uri": "widgets/layout/column/",
+      "version": "1.21.0",
+      "label": "Columna 14",
+      "config": {
+        "space": {
+          "distance": 1,
+          "unit": "px"
+        },
+        "style": {
+          "padding": {
+            "space": [
+              10
+            ],
+            "unit": "px"
+          },
+          "justifyContent": "flex-start",
+          "alignItems": "stretch"
+        }
+      },
+      "id": "widget_237",
+      "layouts": {
+        "DEFAULT": {
+          "SMALL": "layout_112"
+        }
+      }
+    },
+    "widget_239": {
+      "uri": "widgets/evacuacion-volcanica/",
+      "version": "12.1.0",
+      "label": "Evacuación volcánica 8",
+      "config": {
+        "mode": "completo",
+        "showHeading": true,
+        "showPhoto": true,
+        "showDistance": true,
+        "showDuration": true,
+        "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+        "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+        "mobileInterface": true,
+        "enable_buscador": false,
+        "enable_gps": true,
+        "enable_mapa": true,
+        "enable_ficha": true,
+        "enable_ruta": true,
+        "enable_distancia": true,
+        "enable_tiempo": true,
+        "enable_recomendaciones": true,
+        "enable_acerca": true,
+        "enable_encabezado": false,
+        "featuresConfigured": true
+      },
+      "id": "widget_239",
+      "useMapWidgetIds": [
+        "widget_198"
+      ]
+    },
+    "widget_241": {
+      "uri": "widgets/evacuacion-volcanica/",
+      "version": "12.1.0",
+      "label": "Evacuación volcánica 9",
+      "config": {
+        "mode": "completo",
+        "showHeading": true,
+        "showPhoto": true,
+        "showDistance": true,
+        "showDuration": true,
+        "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+        "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+        "routeEngine": "osrm",
+        "enable_buscador": false,
+        "enable_gps": false,
+        "enable_mapa": false,
+        "enable_ficha": false,
+        "enable_ruta": false,
+        "enable_distancia": false,
+        "enable_tiempo": false,
+        "enable_recomendaciones": false,
+        "enable_acerca": false,
+        "enable_encabezado": true,
+        "featuresConfigured": true
+      },
+      "id": "widget_241",
+      "useMapWidgetIds": [
+        "widget_198"
+      ]
+    },
+    "widget_242": {
+      "uri": "widgets/evacuacion-volcanica/",
+      "version": "12.1.0",
+      "label": "Evacuación volcánica 10",
+      "config": {
+        "mode": "completo",
+        "showHeading": true,
+        "showPhoto": true,
+        "showDistance": true,
+        "showDuration": true,
+        "routeUrl": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+        "geocodeUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+        "mobileInterface": true,
+        "enable_buscador": false,
+        "enable_gps": true,
+        "enable_mapa": true,
+        "enable_ficha": true,
+        "enable_ruta": true,
+        "enable_distancia": true,
+        "enable_tiempo": true,
+        "enable_recomendaciones": true,
+        "enable_acerca": true,
+        "enable_encabezado": false,
+        "featuresConfigured": true
+      },
+      "id": "widget_242",
+      "useMapWidgetIds": [
+        "widget_198"
+      ]
+    }
+  },
+  "widgetsManifest": {},
+  "views": {},
+  "sections": {},
+  "dialogs": {
+    "dialog_1": {
+      "id": "dialog_1",
+      "mode": "FIXED",
+      "blockPage": true,
+      "sizeMode": {
+        "LARGE": {
+          "widthMode": "CUSTOM",
+          "heightMode": "CUSTOM",
+          "width": "800px",
+          "height": "600px",
+          "position": "MIDDLE_CENTER"
+        }
+      },
+      "interactionType": null,
+      "interactionStyles": null,
+      "confirmBeforeClose": true,
+      "alwaysShowConfirmation": false,
+      "dialogBackground": {
+        "color": "var(--light)",
+        "fillType": "fill",
+        "image": {
+          "url": ""
+        }
+      },
+      "overlayColor": "var(--dark-900)",
+      "layout": {
+        "LARGE": "layout_25"
+      },
+      "index": 0,
+      "isSplash": false,
+      "closeWhenClickOverlay": true,
+      "label": "Ventana"
+    }
+  },
+  "dataSources": {
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_MAP",
+      "sourceLabel": "Evacuacion",
+      "itemId": "a4f7a3bd7a4c42b79c7612bb58f6b5ee",
+      "portalUrl": "https://ULL-es.maps.arcgis.com",
+      "childDataSourceJsons": {
+        "18fe2e18e8e-layer-3": {
+          "id": "dataSource_1-18fe2e18e8e-layer-3",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Puntos_recogida",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "0b1298e29f844203ab5076d68493e3e9",
+          "layerId": "0",
+          "url": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/Puntos_recogida/FeatureServer/0",
+          "query": {
+            "id": "default",
+            "label": "Puntos_recogida"
+          },
+          "isHidden": false
+        },
+        "1902547a666-layer-3": {
+          "id": "dataSource_1-1902547a666-layer-3",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "Zonificacion",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "4de98947e60d4720b978445318d171a1",
+          "layerId": "0",
+          "url": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/Zonificacion/FeatureServer/0"
+        }
+      },
+      "isHidden": false
+    }
+  },
+  "messageConfigs": {
+    "messageConfig_6": {
+      "id": "messageConfig_6",
+      "widgetId": "widget_198",
+      "messageType": "DATA_RECORDS_SELECTION_CHANGE",
+      "actions": [
+        {
+          "actionId": "filter-data-record-action-1718956184301",
+          "messageWidgetId": "widget_198",
+          "actionName": "filter data record action",
+          "description": null,
+          "config": {
+            "messageUseDataSource": {
+              "dataSourceId": "dataSource_1-1902547a666-layer-3",
+              "mainDataSourceId": "dataSource_1-1902547a666-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            },
+            "actionUseDataSource": {
+              "dataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "mainDataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            },
+            "sqlExprObj": null,
+            "enabledDataRelationShip": true,
+            "enableQueryWithCurrentExtent": true,
+            "connectionType": "SET_CUSTOM_FIELDS",
+            "fieldConditions": [
+              {
+                "messageField": "NUM",
+                "actionField": "NUM"
+              }
+            ],
+            "fieldConditionsLogic": "AND"
+          },
+          "version": "1.14.0",
+          "useDataSources": [
+            {
+              "dataSourceId": "dataSource_1-1902547a666-layer-3",
+              "mainDataSourceId": "dataSource_1-1902547a666-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            },
+            {
+              "dataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "mainDataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            }
+          ]
+        },
+        {
+          "actionId": "select-data-record-action-1796042161050-3",
+          "messageDataSourceId": null,
+          "sectionId": null,
+          "messageWidgetId": "widget_198",
+          "actionName": "select data record action",
+          "config": {
+            "messageUseDataSource": {
+              "dataSourceId": "dataSource_1-1902547a666-layer-3",
+              "mainDataSourceId": "dataSource_1-1902547a666-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            },
+            "actionUseDataSource": {
+              "dataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "mainDataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            },
+            "sqlExprObj": null,
+            "enabledDataRelationShip": true,
+            "connectionType": null,
+            "fieldConditions": [
+              {
+                "messageField": "NUM",
+                "actionField": "NUM"
+              }
+            ]
+          },
+          "version": "1.22.0",
+          "useDataSources": [
+            {
+              "dataSourceId": "dataSource_1-1902547a666-layer-3",
+              "mainDataSourceId": "dataSource_1-1902547a666-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            },
+            {
+              "dataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "mainDataSourceId": "dataSource_1-18fe2e18e8e-layer-3",
+              "rootDataSourceId": "dataSource_1",
+              "fields": [
+                "NUM"
+              ]
+            }
+          ]
+        }
+      ],
+      "enable": false
+    },
+    "messageConfig_14": {
+      "id": "messageConfig_14",
+      "messageType": "EXTENT_CHANGE",
+      "actions": [],
+      "widgetId": "widget_198",
+      "enable": false
+    },
+    "messageConfig_16": {
+      "id": "messageConfig_16",
+      "messageType": "LOCATION_CHANGE",
+      "actions": [],
+      "widgetId": "widget_198",
+      "enable": true
+    }
+  },
+  "pageStructure": [
+    {
+      "page_0": []
+    }
+  ],
+  "timestamp": 1796122151634,
+  "header": {
+    "layout": {
+      "LARGE": "layout_24",
+      "MEDIUM": "layout_50",
+      "SMALL": "layout_113"
+    },
+    "height": {
+      "LARGE": 57,
+      "SMALL": 67,
+      "MEDIUM": 86
+    },
+    "backgroundColor": "var(--secondary)"
+  },
+  "attributes": {
+    "portalUrl": "https://ULL-es.maps.arcgis.com",
+    "isWebTier": false,
+    "clientId": "",
+    "express": false,
+    "title": "Articulo_GEOFOCUS_done",
+    "description": "",
+    "type": "Web Experience",
+    "thumbnail": null
+  },
+  "sharedThemeVariables": null,
+  "customTheme": {},
+  "utilities": {
+    "utility_1": {
+      "id": "utility_1",
+      "type": "GEOCODING",
+      "name": "geocode",
+      "label": "ArcGIS World Geocoding Service",
+      "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer",
+      "source": "org",
+      "orgSetting": {
+        "northLat": "Ymax",
+        "southLat": "Ymin",
+        "eastLon": "Xmax",
+        "westLon": "Xmin",
+        "name": "ArcGIS World Geocoding Service",
+        "batch": true,
+        "placefinding": true,
+        "suggest": true
+      },
+      "taskName": "ArcGIS World Geocoding Service",
+      "index": 0
+    },
+    "utility_2": {
+      "id": "utility_2",
+      "type": "ROUTING",
+      "name": "route",
+      "label": "Ruta",
+      "url": "https://route.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+      "source": "org"
+    },
+    "utility_3": {
+      "id": "utility_3",
+      "type": "ROUTING",
+      "source": "custom",
+      "url": "https://route-api.arcgis.com/arcgis/rest/services/World/Route/NAServer/Route_World",
+      "label": "Route_World"
+    },
+    "utility_4": {
+      "id": "utility_4",
+      "type": "PRINTING",
+      "name": "printTask",
+      "label": "Impresión",
+      "url": "https://utility.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer/Export%20Web%20Map%20Task",
+      "source": "org",
+      "orgSetting": {}
+    }
+  },
+  "mainLocale": "es-es",
+  "lastEditor": "nmartinr_ULL_es",
+  "publishTimestamp": 1796122152460
+}
