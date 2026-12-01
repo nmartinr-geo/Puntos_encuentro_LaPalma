@@ -1174,7 +1174,7 @@
         "enable_encabezado": false,
         "showWarning": false,
         "routeEngine": "ors",
-        "orsProxyUrl": "evacuacion-lapalma.nmartinraya.workers.dev"
+        "orsProxyUrl": "https://evacuacion-lapalma.nmartinraya.workers.dev/directions"
       },
       "id": "widget_220",
       "useMapWidgetIds": [
